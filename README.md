@@ -59,16 +59,6 @@ run state are stored under `data/`. Both directories are local and excluded from
 
 <a name="release-scope"></a>
 
-## 📦 Release Scope
-
-This release includes the **Resource-to-Skill** stage: PDF/HTML source processing,
-automatic manual discovery, a local web interface, a command-line runner, and
-Skill/Reference construction and export.
-
-Execution-guided skill self-evolution and the benchmark components described in
-the paper are planned for future releases.
-
-<a name="acknowledgments"></a>
 
 ## 🙏 Acknowledgments
 
