@@ -1,0 +1,7 @@
+requests==2.31.0
+desktop-env==0.1.22
+beautifulsoup4==4.15.0
+PyMuPDF==1.28.0
+transformers==4.35.2
+huggingface-hub==0.36.2
+tokenizers==0.15.2

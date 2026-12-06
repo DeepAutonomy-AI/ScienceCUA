@@ -1,0 +1,17 @@
+/.temp
+/.in
+/.out
+
+.vscode
+.VSCodeCounter
+.DS_Store
+__pycache__/
+*.py[cod]
+
+/logs/*
+/tmp/
+/temp/*
+/vmware/*
+
+.vmware_lck
+.vmware_vms
