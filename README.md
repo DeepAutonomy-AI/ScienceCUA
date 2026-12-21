@@ -8,8 +8,11 @@
 
 Turn scientific software documentation into reusable Skills and queryable References.
 
-The static paper website and local preview instructions are available in
-[`website/`](website/README.md).
+<a name="news"></a>
+
+## 🔥 News
+
+- **[2026.12]** 🎉 **ScienceCUA** has been accepted to **ICLR 2027**!
 
 <a name="overview"></a>
 
@@ -55,10 +58,7 @@ Automatic discovery requires a working web-search API. You can also supply
 files or URLs directly.
 
 Generated entries and audit files are saved under `output/`. Source captures and
-run state are stored under `data/`. Both directories are local and excluded from Git.
-
-<a name="release-scope"></a>
-
+run state are stored under `data/`.
 
 <a name="scienceboard-verified"></a>
 
